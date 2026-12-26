@@ -1,0 +1,8 @@
+node_modules/
+check/
+index.html
+test.html
+*.zip
+*.log
+.env*
+.DS_Store
